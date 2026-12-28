@@ -219,10 +219,10 @@ For bird’s‑eye views in single or bi‑manual setups.
 
 #### 3. Base Mounts
 
-| Raised Leader Base | 4040 Aluminum Profile Mount |
-|:-------------------:|:---------------------------:|
-<img src="media/Raised_Base.jpeg" height="150"> | <img src="media/4040_base_mount.jpg" height="150">  
-[Download STL](Optional/Raised_Base/Raised_Base_Extension.stl) | [Instructions](Optional/4040_Base_Mount/README.md)
+| Raised Leader Base | 4040 Aluminum Profile Mount | M6 Breadboard Base (SO101) |
+|:-------------------:|:---------------------------:|:---------------------------:|
+<img src="media/Raised_Base.jpeg" height="150"> | <img src="media/4040_base_mount.jpg" height="150"> | <img src="media/breadboard_base.png" height="150">
+[Download STL](Optional/Raised_Base/Raised_Base_Extension.stl) | [Instructions](Optional/4040_Base_Mount/README.md) | [Instructions](Optional/Breadboard_Base/README.md)
 
 #### 4. Tactile Sensing (AnySkin)  
 Add touch sensing to your gripper.  
